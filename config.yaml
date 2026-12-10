@@ -21,12 +21,12 @@ teams:
       - skullquake
   - name: identity-common-ts-admin
     maintainers:
-      - TimoGlastra
       - cre8
+      - TimoGlastra
   - name: identity-common-ts-maintainers
     maintainers:
-      - TimoGlastra
       - cre8
+      - TimoGlastra
     members:
       - berendsliedrecht
       - hacdias
@@ -40,9 +40,9 @@ teams:
     maintainers:
       - PatStLouis
     members:
-      - Jsyro
       - esune
       - jamshale
+      - Jsyro
       - loneil
   - name: sd-jwt-dotnet-maintainers
     maintainers:
@@ -62,8 +62,8 @@ teams:
     members:
       - Abdulbois
       - AlexanderShenshin
-      - Vanderkast
       - ashcherbakov
+      - Vanderkast
   - name: sd-jwt-vc-dm-maintainers
     maintainers:
       - lukasjhan
@@ -90,8 +90,8 @@ teams:
     maintainers:
       - wenjing
     members:
-      - Folyd
       - alanpoon
+      - Folyd
       - tediou5
   - name: trs-maintainers
     maintainers:
@@ -127,6 +127,16 @@ repositories:
     teams:
       ehr-wallet-maintainers: maintain
     visibility: public
+  - name: farmworker-wallet-os
+    teams:
+      fwos-developers: write
+      fwos-maintainers: maintain
+    visibility: public
+  - name: farmworker-wallet-os-kms
+    teams:
+      fwos-developers: write
+      fwos-maintainers: maintain
+    visibility: public
   - name: governance
     teams:
       lf-employees: maintain
@@ -134,18 +144,8 @@ repositories:
     visibility: public
   - name: identity-common-ts
     teams:
-      identity-common-ts-maintainers: maintain
       identity-common-ts-admin: admin
-    visibility: public
-  - name: farmworker-wallet-os
-    teams:
-      fwos-maintainers: maintain
-      fwos-developers: write
-    visibility: public
-  - name: farmworker-wallet-os-kms
-    teams:
-      fwos-maintainers: maintain
-      fwos-developers: write
+      identity-common-ts-maintainers: maintain
     visibility: public
   - name: PyDentity-Wallet
     teams:
@@ -171,14 +171,6 @@ repositories:
     teams:
       sd-jwt-vc-dm-maintainers: maintain
     visibility: public
-  - name: trs
-    teams:
-      trs-maintainers: maintain
-    visibility: public
-  - name: tsp
-    teams:
-      tsp-maintainers: maintain
-    visibility: public
   - name: tmcp-credentials
     teams:
       tmcp-credentials-maintainers: maintain
@@ -190,6 +182,14 @@ repositories:
   - name: tmcp-rust
     teams:
       tmcp-rust-maintainers: maintain
+    visibility: public
+  - name: trs
+    teams:
+      trs-maintainers: maintain
+    visibility: public
+  - name: tsp
+    teams:
+      tsp-maintainers: maintain
     visibility: public
   - name: tuvali
     teams:
