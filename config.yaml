@@ -47,10 +47,6 @@ teams:
   - name: sd-jwt-dotnet-maintainers
     maintainers:
       - thomas-tran
-  - name: sd-jwt-kotlin-maintainers
-    maintainers:
-      - aceshim
-      - fabian-hk
   - name: sd-jwt-python-maintainers
     maintainers:
       - danielfett
@@ -154,10 +150,6 @@ repositories:
   - name: sd-jwt-dotnet
     teams:
       sd-jwt-dotnet-maintainers: maintain
-    visibility: public
-  - name: sd-jwt-kotlin
-    teams:
-      sd-jwt-kotlin-maintainers: maintain
     visibility: public
   - name: sd-jwt-python
     teams:
