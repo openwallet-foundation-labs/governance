@@ -36,31 +36,6 @@ teams:
       - ryjones
     members:
       - SeanBohan
-  - name: mdoc-ts-admin
-    maintainers:
-      - TimoGlastra
-    members:
-      - berendsliedrecht
-  - name: mdoc-ts-maintainers
-    maintainers:
-      - TimoGlastra
-    members:
-      - berendsliedrecht
-      - hacdias
-      - marsouin
-  - name: multiformat-vc-ios-maintainers
-    maintainers:
-      - gauravping
-    members:
-      - bhavyachauhan-ping
-  - name: openid-federation-ts-admins
-    maintainers:
-      - TimoGlastra
-  - name: openid-federation-ts-maintainers
-    maintainers:
-      - TimoGlastra
-    members:
-      - berendsliedrecht
   - name: pydentity-wallet-maintainers
     maintainers:
       - PatStLouis
@@ -139,24 +114,6 @@ teams:
     members:
       - ckm007
       - gsasikumar
-  - name: vc-api-developers
-    maintainers:
-      - jrhender
-    members:
-      - ShikharBhatt
-      - ni3gavhane
-      - nichonien
-  - name: vc-api-maintainers
-    maintainers:
-      - jrhender
-  - name: wallet-framework-dotnet-maintainers
-    maintainers:
-      - CHempel-esatus
-      - Dindexx
-      - JoTiTu
-      - ntsbs
-    members:
-      - kenkosmowski
 repositories:
   - name: .github
     teams:
@@ -180,11 +137,6 @@ repositories:
       identity-common-ts-maintainers: maintain
       identity-common-ts-admin: admin
     visibility: public
-  - name: openid-federation-ts
-    teams:
-      openid-federation-ts-maintainers: maintain
-      openid-federation-ts-admins: admin
-    visibility: public
   - name: farmworker-wallet-os
     teams:
       fwos-maintainers: maintain
@@ -194,15 +146,6 @@ repositories:
     teams:
       fwos-maintainers: maintain
       fwos-developers: write
-    visibility: public
-  - name: expo-mdoc-data-transfer
-    teams:
-      mdoc-ts-admin: admin
-      mdoc-ts-maintainers: maintain
-    visibility: public
-  - name: multiformat-vc-ios
-    teams:
-      multiformat-vc-ios-maintainers: write
     visibility: public
   - name: PyDentity-Wallet
     teams:
@@ -255,13 +198,4 @@ repositories:
   - name: tuvali-ios-swift
     teams:
       tuvali-maintainers: maintain
-    visibility: public
-  - name: vc-api
-    teams:
-      vc-api-maintainers: maintain
-      vc-api-developers: write
-    visibility: public
-  - name: wallet-framework-dotnet
-    teams:
-      wallet-framework-dotnet-maintainers: maintain
     visibility: public
